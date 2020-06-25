@@ -1,4 +1,5 @@
 # Welcome to the BlenderTools wiki!
-Here you can find the links to the documentation for each of the Blender Addons in this Repo
+Here you can find the links to the documentation for each of the Blender Addons in this Repository. There is also video documentation that accompanies most of the written documentation, so be sure to look for the links to those videos under each section!
 
 * Send to Unreal
+* UE to Rigify
