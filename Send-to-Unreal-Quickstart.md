@@ -59,6 +59,6 @@ NOTE: on windows, if you see this security alert, go ahead and allow Blender acc
 
 You should now see the cube in unreal under untitled category > untitled asset > Cube.
 
-![15](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/quickstart/15.png)
+![14](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/quickstart/14.png)
 
 As you can see, Send to Unreal is now working!
