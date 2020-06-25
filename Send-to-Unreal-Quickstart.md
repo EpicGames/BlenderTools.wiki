@@ -1,6 +1,6 @@
 # Quickstart
 ### Video:
-[QuickStart Video](google.com)
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/quickstart/1.png)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/quickstart.mp4)
 
 ### Text:
 This quick start guide will help you get up and running with the Send to Unreal addon.
