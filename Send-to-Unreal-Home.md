@@ -7,9 +7,9 @@ Contents:
 * Collections
 * NLA strips
 * Preferences
-* * Paths
-* * Export
-* * Import
-* * Validations
+  * Paths
+  * Export
+  * Import
+  * Validations
 * Errors
 * FAQ
