@@ -5,7 +5,7 @@ Quickstart Video
 ### Text:
 This quick start guide will help you get up and running with the Send to Unreal addon.
 
-First thing you need to do is open Blender. You need to install the add on. Go to Edit > Preferences then to addons. Click ‘install’. 
+First thing you need to do is open Blender. You need to install the add on. Go to Edit > Preferences then to addons. Click ‘install’.
 ![1](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/quickstart/1.png)
 
 Go to the location where you have your addon on disk and install the zip file. Once installed. Go ahead and activate it. 
