@@ -4,6 +4,12 @@ The settings for ‘Send to Unreal’ are located under the addon preferences. G
 
 ![1](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/preferences/1.png)
 
+**Always use unreal scene scale:**
+
+Sets Blender’s scene scale to 0.01 unit scale, and scales the camera clipping plane, and viewport grid accordingly.
+
+![9](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/scene_scale/9.png)
+
 There you can find the ‘Send to Unreal’ addon. You'll see this preferences section, and it will have several sections in it: ‘Paths’, ‘Export’, ‘Import’, and ‘Validations’.
 
 ![2](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/preferences/2.png)
