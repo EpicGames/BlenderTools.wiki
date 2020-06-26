@@ -44,6 +44,7 @@ The best way to avoid this problem in the first place, is to ensure that your sc
 ![9](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/scene_scale/9.png)
 
 **Always use unreal scene scale:**
+
 Sets Blender’s scene scale to 0.01 unit scale, and scales the camera clipping plane, and viewport grid accordingly.
  
 In summary always use scene scale 0.01 when working with skeletal meshes in blender and unreal.
