@@ -6,7 +6,7 @@ The settings for ‘Send to Unreal’ are located under the addon preferences. G
 
 **Always use unreal scene scale:**
 
-On a file load, sets Blender’s scene scale to 0.01 unit scale, and scales the camera clipping plane, and viewport grid accordingly.
+On a file load, sets Blender’s scene scale to 0.01 unit scale, and scales the camera clipping plane, and viewport grid accordingly. To learn more about this view the section on [scene scale](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Scene-Scale)
 
 ![9](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/scene_scale/9.png)
 
