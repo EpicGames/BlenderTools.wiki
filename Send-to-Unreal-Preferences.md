@@ -14,10 +14,10 @@ There you can find the ‘Send to Unreal’ addon. You'll see this preferences s
 
 ![2](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/preferences/2.png)
 
-* Paths
-* Export
-* Import
-* Validations
+* [Paths](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Paths)
+* [Export](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Export)
+* [Import](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Import)
+* [Validations](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Validations)
 
 One thing to note is that the settings that you modify here will persist across blender sessions. So whether you close blender or you open a new file, the settings will remain at their current values. If you save your blender file, then the current settings data gets written into the .blend file. When that .blend file is loaded again, it loads in whatever settings were saved in the blend file.
 
