@@ -1,6 +1,6 @@
 # Paths
 ### Video:
-Paths Video
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/paths.png)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/paths.mp4)
 
 ### Text:
 
