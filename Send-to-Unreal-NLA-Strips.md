@@ -1,6 +1,7 @@
 # NLA Strips
 ### Video:
-NLA Strips Video
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/nla_strips.png?)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/nla_strips.mp4)
+
 ### Text:
 
 Send to Unreal uses NLA strips to associate particular actions with particular objects. Understanding this relationship is essential to exporting your actions correctly. Let's look at an example with the Mannequin that has the ThirdPersonRun animation on it. 
