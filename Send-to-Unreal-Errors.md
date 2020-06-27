@@ -1,6 +1,6 @@
 # Errors:
 
-**You do not have the correct objects under the "Mesh" or "Rig" collections or your rig does not have any actions to export!**
+### **You do not have the correct objects under the "Mesh" or "Rig" collections or your rig does not have any actions to export!**
 
 You could receive this error if you did not move the objects you wanted to export under the ‘Mesh’ or ‘Rig’ collections, or if you moved the wrong object types under those collections, or if you hid all your objects under those collections.  This will also be thrown if you are trying to export just a rig object with no mesh and it does not have any animation data, or it’s animation data is muted.
 
