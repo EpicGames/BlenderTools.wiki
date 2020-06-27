@@ -16,4 +16,4 @@ Contents:
   * [Import](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Import)
   * [Validations](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Validations)
 * [Errors](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Errors)
-* FAQ
+* [FAQ](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-FAQ)
