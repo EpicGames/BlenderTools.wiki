@@ -1,6 +1,6 @@
 # Import
 ### Video:
-Import Video
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/import.png)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/import.mp4)
 
 ### Text:
 
