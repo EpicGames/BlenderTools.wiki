@@ -12,7 +12,7 @@ Contents:
 * [NLA strips](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-NLA-Strips)
 * [Preferences](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Preferences)
   * [Paths](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Paths)
-  * [Export](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Paths)
+  * [Export](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Export)
   * [Import](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Import)
   * [Validations](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Validations)
 * [Errors](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Errors)
