@@ -1,6 +1,6 @@
 # Export
 ### Video:
-Export Video
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/export.png)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/export.mp4)
 
 ### Text:
 Let's take a look at the export settings. If you look under the export settings, you'll see a series of options. All these options are operations that will get applied to your objects before they're exported to a FBX file.
