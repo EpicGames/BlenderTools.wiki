@@ -1,6 +1,7 @@
 # Collections
 ### Video:
-Collections Video
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/collections.png?)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/collections.mp4)
+
 ### Text:
 
 Send to Unreal creates several collections for you. These collections are important, and each name is a reserved name for Send to Unreal. The exact names are: ‘Mesh’, ‘Rig’, ‘Extras’.
