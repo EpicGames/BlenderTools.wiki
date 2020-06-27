@@ -10,7 +10,7 @@ First, let's talk about the settings under the ‘Paths’ section. You'll see t
 
 When using ‘Send to Unreal’ the paths are the relative paths from your open Unreal project that ‘Send to Unreal’ uses when it runs the import. The ‘Game’ folder is equivalent to the ‘Content’ folder you see in your open Unreal project.
 
-![2](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/paths/2.png)
+![2](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/paths/2.png)![2.5](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/paths/2.5.png)
 
 When using ‘Export to Disk’, the path is the full path to the folder where the files will be exported on disk.
 
