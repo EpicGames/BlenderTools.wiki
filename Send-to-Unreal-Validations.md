@@ -1,6 +1,6 @@
 # Validations
 ### Video:
-Validations Video
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/validations.png)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/validations.mp4)
 
 ### Text:
 
