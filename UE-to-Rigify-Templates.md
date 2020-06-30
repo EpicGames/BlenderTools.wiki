@@ -1,6 +1,6 @@
 # Templates
 ### Video:
-[![](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/thumbnails/quickstart.png?)](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/templates.mp4)
+[![](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/thumbnails/templates.png?)](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/templates.mp4)
 
 ### Text:
 Let's talk about templates in ‘UE to Rigify’.
