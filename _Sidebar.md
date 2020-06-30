@@ -24,3 +24,4 @@
   * [Node Editor Panel](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Node-Editor-Panel)
   * [Errors](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Errors)
   * [FAQ](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-FAQ)
+* [Creating Issues](https://github.com/EpicGames/BlenderTools/wiki/Creating-Issues)
