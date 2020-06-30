@@ -12,7 +12,7 @@ Contents:
 * [New Template Example](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-New-Template-Example)
 * [Animation](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Animation)
 * [Hot Keys](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Hot-Keys)
-* [UE to Rigify Panel](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-UE-to-Rigify-Panel)
+* [UE to Rigify Panel](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Panel)
 * [Node Editor Panel](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Node-Editor-Panel)
 * [Errors](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Errors)
 * [FAQ](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-FAQ)
