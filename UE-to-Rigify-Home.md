@@ -5,6 +5,8 @@ Welcome to the documentation for the ‘UE to Rigify’ addon.  There is written
 
 If you are new, view the [quickstart](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Quickstart) to get up and running with the addon!
 
+The documentation is designed to be read/watched in sequential order, but feel free to view it in the way the helps you most.
+
 Contents:
 * [Quickstart](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Quickstart)
 * [Templates](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Templates)
