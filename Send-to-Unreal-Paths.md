@@ -20,7 +20,7 @@ When using ‘Both’, it will export to the specified folders on disk and impor
 
 **Mesh Folder (Unreal)**:
 
-This is the mesh import path. All your static and skeletal meshes will be imported to this location in your open Unreal Project.  
+This is the mesh import path. All your static and skeletal meshes will be imported to this location in your open unreal project.  
 
 
 **Animation Folder (Unreal):**
