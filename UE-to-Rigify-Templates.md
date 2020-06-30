@@ -15,46 +15,46 @@ This is possible because of a predefined template for the unreal mannequin chara
 
 If I wanted to create a new template, I could go over here to this template panel and I could click ‘create new’.
 
-![2](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/2.png)
+![3](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/3.png)
 
 You can see that it adds in one of the default Rigify meta rigs.
 
-![3](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/3.png)
+![4](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/4.png)
 
 So basically, how this process works is you pick one of these default Rigify meta rigs and use one as a starting point.
 
-![4](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/4.png)
+![5](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/5.png)
 
 You name it, and then click ‘Save Metarig’.
 
-![5](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/5.png)
+![6](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/6.png)
 
 Now I am back in ‘Source’ mode. If I click this delete button, I can remove this template.
 
-![6](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/6.png)
+![7](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/7.png)
 
 Also, you can import templates from an external file. To demonstrate this, I'm going to switch over to another file where I have another character.
 
-![7](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/7.png)
+![8](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/8.png)
 
 The unreal mannequin template is not gonna work with this. So I need to import the template that was made for this character. I'm gonna go over to the header menu and select Edit > Preferences > Addons > UE to Rigify. Here you can see there is an import template and export template import template.
 
-![8](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/8.png)
+![9](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/9.png)
 
 I'm just gonna import this template file from disk.
 
-![9](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/9.png)
+![10](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/10.png)
 
 Now if I click ‘Convert’. You can see that the rig is generated from this template, and it all matches up because this template has been created specifically for this character.
 
-![10](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/10.png)
+![11](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/11.png)
 
 Now let's say we made modifications to this character’s template and we want someone else to be able to use it. All we have to do is go to Edit > Preferences > UE to Rigify and ‘Export Template’.
 
-![11](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/11.png)
+![12](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/12.png)
 
 You can select which template you want to export in the side panel of the export window.
 
-![12](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/12.png)
+![13](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/templates/13.png)
 
 That is how you can use templates in ‘UE to Rigify’!
