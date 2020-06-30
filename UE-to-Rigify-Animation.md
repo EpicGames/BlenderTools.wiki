@@ -1,4 +1,4 @@
-# Templates
+# Animation
 ### Video:
 [![](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/thumbnails/animation.png?)](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/animation.mp4)
 
@@ -18,6 +18,7 @@ NOTE:
 ‘UE to Rigify’ renames the original action to have ‘SOURCE_’ in front of it. It prefixes every action from the ‘Source’ rig so it does not overwrite any bone animations just in case the Rigify ‘Control’ rig and the ‘Source’ rig happen to have matching bone names.
 
 Let's talk about freezing your rig. You'll see this lock icon up by your ‘Source’ rig picker.
+
 ![3](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/images/animation/3.png)
 
 If you select this, this will freeze your rig and prevent any changes from happening to the rig.
