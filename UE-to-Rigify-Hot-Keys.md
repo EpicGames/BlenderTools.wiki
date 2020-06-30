@@ -4,10 +4,12 @@
 In the 3D view while in ‘FK to Source’ and ‘Source to Deform’ mode, this activates a pie menu with these options:
 
   * **Link Selected Bones**
+  
   Create nodes that will have sockets with names of the selected bones
 
 
   * **Nodes from Selected Bones**
+  
   Create a pair of linked nodes from the selected bones
 
 
