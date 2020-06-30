@@ -7,8 +7,6 @@ If you are new to these tools, be sure to look for the 'quickstart' sections und
 * [UE to Rigify](https://github.com/EpicGames/BlenderTools/wiki/UE-to-Rigify-Home)
 
 
-# Creating Issues
-
 # Bug
 ### IMPORTANT: Do this before you create a bug ticket!
   1. Remove Send to Unreal
@@ -18,17 +16,12 @@ If you are new to these tools, be sure to look for the 'quickstart' sections und
 Use the **'Bug'** Label
 
 ### In the description paste in and edit the following:
-  **Steps to Reproduce the Problem:** i.e. I clicked Pipeline > Export > Send to Unreal
-  
-  **Error Log:** Paste the full error log
-  
-  **OS:** i.e.Windows, Mac, Linux
-  
-  **Send to Unreal Version:** i.e. Send to Unreal 1.4.0
-  
-  **Blender Version:** i.e. Blender 2.83
-  
-  **Unreal Version:** i.e. Unreal 4.25
+* **Steps to Reproduce the Problem:** i.e. I clicked Pipeline > Export > Send to Unreal
+* **Error Log:** Paste the full error log
+* **OS:** i.e.Windows, Mac, Linux
+* **Send to Unreal Version:** i.e. Send to Unreal 1.4.0
+* **Blender Version:** i.e. Blender 2.83
+* **Unreal Version:** i.e. Unreal 4.25
 
 # Feature
 ### IMPORTANT: Do this before you create a feature ticket!
@@ -40,6 +33,5 @@ Use the **'Bug'** Label
 Use the **'Feature'** Label
 
 ### In the description paste in and edit the following:
-  **Asset Type:** i.e This is for Skeletal Meshes or Collision Assets, or Dynamics, etc.
-  
-  **Workflow:** i.e. This is a very common thing all that environment artists have to do.
+* **Asset Type:** i.e This is for Skeletal Meshes or Collision Assets, or Dynamics, etc.
+* **Workflow:** i.e. This is a very common thing all that environment artists have to do.
