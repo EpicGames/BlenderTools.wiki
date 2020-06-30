@@ -1,4 +1,4 @@
-# Quickstart
+# Modes
 ### Video:
 [![](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/thumbnails/modes.png?)](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/modes.mp4)
 
