@@ -1,5 +1,5 @@
 # UE to Rigify Documentation
-Welcome to the documentation for the ‘UE to Rigify’ addon.  There is written and video documentation for each of the sections. Feel free to search the docs, read, or watch the videos to get an understanding of how you can use ‘UE to Rigify’ to improve your Blender to Unreal workflow.
+Welcome to the documentation for the ‘UE to Rigify’ addon.  There is written and video documentation for each of the sections. Feel free to search the docs, read, or watch the videos to get an understanding of how you can use ‘UE to Rigify’ to improve your rigging workflow.
 
 [![](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/thumbnails/quickstart.png?)](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/quickstart.mp4)
 
