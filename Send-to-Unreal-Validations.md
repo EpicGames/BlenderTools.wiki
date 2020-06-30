@@ -11,4 +11,4 @@ If this option is on it looks at each material index on the object and it checks
 
 **Check texture references:**
 
-If a texture referenced in an object’s material can not be found in the blend file data than I error message is thrown to the user.
+If a texture referenced in an object’s material can not be found in the blend file data than a error message is thrown to the user.
