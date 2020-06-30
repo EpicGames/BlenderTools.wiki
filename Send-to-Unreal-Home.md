@@ -5,7 +5,7 @@ Welcome to the documentation for the ‘Send to Unreal’ addon.  There is writt
 
 If you are new, view the [quickstart](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Quickstart) to get up and running with the addon!
 
-The documentation is designed to be read/watch in sequential order, but feel free to view it in the way the helps you most.
+The documentation is designed to be read/watched in sequential order, but feel free to view it in the way the helps you most.
 
 Contents:
 * [Quickstart](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Quickstart)
