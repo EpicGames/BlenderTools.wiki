@@ -2,7 +2,7 @@
 ### IMPORTANT: Do this before you create a bug ticket!
   1. Remove the addon.
   1. Shutdown Blender.
-  1. Download and install the latest version.
+  1. Download and install the latest addon version.
   1. Start Blender.
   1. Install the latest addon.
   1. If the bug still exists, report it by copying the info below into a new issue.
