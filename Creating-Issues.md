@@ -14,7 +14,7 @@ Use the **'Bug'** Label
 * **Steps to Reproduce the Problem:** i.e. I clicked Pipeline > Export > Send to Unreal
 * **Error Log:** Paste the full error log
 * **OS:** i.e.Windows, Mac, Linux
-* **Send to Unreal Version:** i.e. Send to Unreal 1.4.0
+* **Addon Version:** i.e. Send to Unreal 1.4.0
 * **Blender Version:** i.e. Blender 2.83
 * **Unreal Version:** i.e. Unreal 4.25
 
