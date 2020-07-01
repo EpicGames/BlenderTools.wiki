@@ -10,6 +10,7 @@
 Use the **'Bug'** Label
 
 ### In the description paste in and edit the following:
+* **Addon:** i.e UE to Rigify
 * **Steps to Reproduce the Problem:** i.e. I clicked Pipeline > Export > Send to Unreal
 * **Error Log:** Paste the full error log
 * **OS:** i.e.Windows, Mac, Linux
