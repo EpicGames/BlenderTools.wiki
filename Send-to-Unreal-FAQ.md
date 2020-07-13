@@ -1,7 +1,7 @@
 # FAQ
 
 ### How do you send a mesh from blender to unreal?
-First make sure your mesh is under the ‘Mesh’ collection, then can do this by clicking in the Blender Header menu Pipeline > Export > Send to Unreal.
+First make sure your mesh is under the ‘Mesh’ collection, then can do this by clicking in the Blender header menu Pipeline > Export > Send to Unreal.
 
 
 ### How do you import bones with the correct scale from blender to unreal?
