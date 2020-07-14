@@ -1,3 +1,8 @@
+# Before creating an issue DO THIS FIRST!
+Search the existing [closed issues](https://github.com/EpicGames/BlenderTools/issues?q=is%3Aissue+is%3Aclosed)
+
+
+
 # Bug
 ### IMPORTANT: Do this before you create a bug ticket!
   1. Remove the addon.
