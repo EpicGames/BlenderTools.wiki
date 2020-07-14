@@ -3,7 +3,7 @@ Search the existing [closed issues](https://github.com/EpicGames/BlenderTools/is
 
 
 
-# Bug
+## Bug
 ### IMPORTANT: Do this before you create a bug ticket!
   1. Remove the addon.
   1. Shutdown Blender.
@@ -24,7 +24,7 @@ Use the **'Bug'** Label
 * **Unreal Version:** i.e. Unreal 4.25
 
 
-# Feature
+## Feature
 ### IMPORTANT: Do this before you create a feature ticket!
   1. Search the Documentation.
   1. Watch all the videos in the documentation.
@@ -39,7 +39,7 @@ Use the **'Feature'** Label
 * **Workflow:** i.e. This is a very common thing that all environment artists have to do.
 
 
-# Questions
+## Questions
 ### IMPORTANT: Do this before you create a question ticket!
   1. Search the Documentation.
   1. Search the FAQ to see if your question was already asked.
