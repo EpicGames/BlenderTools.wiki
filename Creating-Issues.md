@@ -45,10 +45,10 @@ Use the **'Feature'** Label
   1. Search the FAQ to see if your question was already asked.
   1. If question you have is not covered in the documentation or the FAQ, feel free to create a issue.
 
+Create a title with the addon name first ie Send to Unreal - '<your title>'
 
 Use the **'Question'** Label
 
 ### In the description paste in and edit the following:
 * **Addon:** i.e UE to Rigify
-* **Asset Type:** i.e This is for Skeletal Meshes or Collision Assets, or Dynamics, etc.
 * **Question:** i.e. How do you export a template?
