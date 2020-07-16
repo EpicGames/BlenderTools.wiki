@@ -38,8 +38,8 @@ Use the **'Feature'** Label
 
 ### In the description paste in and edit the following:
 * **Addon:** i.e UE to Rigify
-* **Asset Type:** i.e This is for Skeletal Meshes or Collision Assets, or Dynamics, etc.
 * **Workflow:** i.e. This is a very common thing that all environment artists have to do.
+* **Description:** i.e. For this two work you would need to create 2 new operator that are specific to only the 3D view... etc.
 
 
 ## Questions
