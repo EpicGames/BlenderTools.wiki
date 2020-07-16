@@ -38,7 +38,7 @@ Use the **'Feature'** Label
 
 ### In the description paste in and edit the following:
 * **Addon:** i.e UE to Rigify
-* **Workflow:** i.e. This is a very common thing that all environment artists have to do.
+* **Workflow:** i.e. Select a bone, then hit a hot key and get a pie menu with 2 options.
 * **Description:** i.e. For this two work you would need to create 2 new operator that are specific to only the 3D view... etc.
 
 
