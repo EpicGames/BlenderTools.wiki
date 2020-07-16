@@ -12,6 +12,8 @@ Search the existing [closed issues](https://github.com/EpicGames/BlenderTools/is
   1. Install the latest addon.
   1. If the bug still exists, report it by copying the info below into a new issue.
 
+Create a **Title** with the addon name first i.e. Send to Unreal - ```<your title>```
+
 Use the **'Bug'** Label
 
 ### In the description paste in and edit the following:
@@ -30,6 +32,7 @@ Use the **'Bug'** Label
   1. Watch all the videos in the documentation.
   1. If the action you are trying to do is currently not possible, or you think a pretty good case can be made for having a specific set of actions automated, create an issue for a new feature, by copying the info below.
 
+Create a **Title** with the addon name first i.e. Send to Unreal - ```<your title>```
 
 Use the **'Feature'** Label
 
