@@ -45,7 +45,7 @@ Use the **'Feature'** Label
   1. Search the FAQ to see if your question was already asked.
   1. If question you have is not covered in the documentation or the FAQ, feel free to create a issue.
 
-Create a **Title** with the addon name first i.e. Send to Unreal - '''<your title>'''
+Create a **Title** with the addon name first i.e. Send to Unreal - ```<your title>```
 
 Use the **'Question'** Label
 
