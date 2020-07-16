@@ -32,7 +32,7 @@ Use the **'Bug'** Label
   1. Watch all the videos in the documentation.
   1. If the action you are trying to do is currently not possible, or you think a pretty good case can be made for having a specific set of actions automated, create an issue for a new feature, by copying the info below.
 
-Create a **Title** with the addon name first i.e. Send to Unreal - ```<your title>```
+Create a **Title** with the addon name first i.e. UE to Rigify - ```<your title>```
 
 Use the **'Feature'** Label
 
@@ -48,7 +48,7 @@ Use the **'Feature'** Label
   1. Search the FAQ to see if your question was already asked.
   1. If question you have is not covered in the documentation or the FAQ, feel free to create a issue.
 
-Create a **Title** with the addon name first i.e. Send to Unreal - ```<your title>```
+Create a **Title** with the addon name first i.e. UE to Rigify - ```<your title>```
 
 Use the **'Question'** Label
 
