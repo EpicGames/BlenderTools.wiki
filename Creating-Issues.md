@@ -1,5 +1,5 @@
 # Before creating an issue DO THIS FIRST!
-Search the existing [closed issues](https://github.com/EpicGames/BlenderTools/issues?q=is%3Aissue+is%3Aclosed)
+Search the existing [closed issues](https://github.com/EpicGames/BlenderTools/issues)
 
 
 
@@ -30,7 +30,8 @@ Use the **'Bug'** Label
 ### IMPORTANT: Do this before you create a feature ticket!
   1. Search the Documentation.
   1. Watch all the videos in the documentation.
-  1. If the action you are trying to do is currently not possible, or you think a pretty good case can be made for having a specific set of actions automated, create an issue for a new feature, by copying the info below.
+  1. If the action you are trying to do is currently not possible, or you think a pretty good case can be made for having a specific set of actions automated, create an issue with a **'discussion'** label so other users can chime in and discuss the new workflow the new feature. 
+  1. Once the workflow is agreed on create a new feature issue close by copying the info below. Leave links to the new feature issues, and then close the discussion issue.
 
 Create a **Title** with the addon name first i.e. UE to Rigify - ```<your title>```
 
