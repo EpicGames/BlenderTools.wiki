@@ -1,4 +1,4 @@
-# Templates
+# New Template Example
 ### Video:
 [![](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/thumbnails/new_template_example.png?)](https://blender-tools-documentation.s3.amazonaws.com/ue-to-rigify/videos/new_template_example.mp4)
 
