@@ -1,6 +1,6 @@
 # NLA Strips
 ### Video:
-[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/nla_tracks.png?)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/nla_tracks.mp4)
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/nla_tracks.png?)](https://www.youtube.com/watch?v=l0dVg7Oulq8&list=PLZlv_N0_O1gZfQaN9qXynWllL7bzX8H3t&index=4)
 
 ### Text:
 
