@@ -1,6 +1,6 @@
 # Scene Scale
 ### Video:
-[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/scene_scale.png?)](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/scene_scale.mp4)
+[![](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/videos/thumbnails/scene_scale.png?)](https://www.youtube.com/watch?v=K5zvUD695Y4&list=PLZlv_N0_O1gZfQaN9qXynWllL7bzX8H3t&index=2)
 
 ### Text:
 When working with skeletal meshes in blender and sending them to unreal is very important that you understand how scene scale effects the export FBX file. To demonstrate this, I have this Cube that is parented to this armature.
