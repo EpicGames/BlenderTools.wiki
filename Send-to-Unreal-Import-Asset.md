@@ -6,6 +6,6 @@ The Asset importer allows you to import assets then run series of operations on 
 
 ![1](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/import_asset/1.png?)
 
-*** Unreal Engine 4:***
+### Unreal Engine 4:
 
 After the selected FBX file is imported the imported action location fcurves are scaled by 100, the objects are applied with a scale factor of 1, the scale keyframes on the root object are removed, and the keyframe are rounded to the nearest integer based on the current frame rate.
