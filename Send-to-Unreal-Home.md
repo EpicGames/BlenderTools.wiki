@@ -10,6 +10,7 @@ The documentation is designed to be read/watched in sequential order, but feel f
 Contents:
 * [Quickstart](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Quickstart)
 * [Collections](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Collections)
+* [Import Asset](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Import-Asset)
 * [NLA strips](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-NLA-Strips)
 * [Preferences](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Preferences)
   * [Paths](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Paths)
