@@ -8,4 +8,4 @@ The Asset importer allows you to import assets then run series of operations on 
 
 ### Unreal Engine 4:
 
-After the selected FBX file is imported the imported action location fcurves are scaled by 100, the objects are applied with a scale factor of 1, the scale keyframes on the root object are removed, and the keyframe are rounded to the nearest integer based on the current frame rate.
+After the selected FBX file is imported the imported action location fcurves are scaled up to a match the scene scale factor with scale of 1, the objects are applied with a scale factor of 1, the scale keyframes on the root object are removed, and the keyframe are rounded to the nearest integer based on the current frame rate.
