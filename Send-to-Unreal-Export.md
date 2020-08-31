@@ -9,17 +9,14 @@ Let's take a look at the export settings. If you look under the export settings,
 
 
 **Automatically scale bones:**
-
 This automatically scales your armature objects so they import at scale of 1
 
 
 **Export all actions:**
-
 This setting ensures that regardless of the mute values on your NLA tracks, your actions will get exported. It does this by un-muting all NLA tracks before the FBX export.
 
 
 **Auto stash active action:**
-
 This is supposed to simplify the process of creating animation and stashing it into the object’s NLA strips.  With this option turned on you can start animating on an object and export it and not have to manually edit NLA strips.
 
 
@@ -28,7 +25,6 @@ If you are manually editing NLA strips as part of your workflow, it is recommend
 
 
 **Auto sync control NLA strips to source:**
-
 When using ‘UE to Rigify’ with this option turned on, ‘Send to Unreal’ will remove the NLA strips from the source rig, then copy over the strips from the control rig to the source rig.  The values copied over are: nla track name, nla track mute value, strip name, strip start frame, strip end frame, and strip scale.
 
 
@@ -38,10 +34,8 @@ This option will be greyed out if ‘UE to Rigify’ is not installed and activa
 
 
 **Use object origin:**
-
 When active, this option will center each object at world origin before it is exported to an FBX, then it will move each object back to its original position.
 
 
 **FBX Settings:**
-
 All the standard FBX export settings that are in the normal blender fbx export. The only settings missing are: exporting by selection or by a collection and exporting all of your actions versus exporting just actions in an object NLA strip. Also you can’t change which object types can be exported. (only types ‘Empty’, ‘Armature’, and ‘Mesh’ are supported).
