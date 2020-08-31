@@ -33,6 +33,12 @@ In order for this to work properly you must name your associated LOD assets with
 
 ![1](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/import/1.png)
 
+
+**Object name as root bone:**
+
+This uses the armature object's name in blender as the root bone name in Unreal.
+
+
 **Launch FBX Import UI:**
 
 When enabled this option launches the FBX import UI in Unreal.
