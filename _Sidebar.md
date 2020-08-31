@@ -2,7 +2,6 @@
 [Home](https://github.com/EpicGames/BlenderTools/wiki)
 * [Send to Unreal](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Home)
   * [Quickstart](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Quickstart)
-  * [Scene Scale](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Scene-Scale)
   * [Collections](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Collections)
   * [NLA strips](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-NLA-Strips)
   * [Preferences](https://github.com/EpicGames/BlenderTools/wiki/Send-to-Unreal-Preferences)
