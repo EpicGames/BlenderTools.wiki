@@ -39,12 +39,7 @@ This specified mesh did not pass the ‘Check for unused materials’ validation
 
 This specified mesh did not pass the ‘Check texture references’ validation.
 
+### **You do not have a collection "<collection_name>" in your scene! Please create it!**
 
-### **Your scene scale is 1.0, this can cause bone scaling issues in Unreal. It is recommended that your scene scale is 0.01!**
-
-Clicking ‘Ok’ will try to fix this automatically. Otherwise click outside the dialog to do nothing. For more information on this, read the section of the documentation on scene scale.
-
-### **Your scene scale is 1.0, and your rig has keyed animation. Set your scene scale to 0.01 and fix your rig!**
-
-Click ‘Ok’ to read the documentation on scene scale. Otherwise click outside the dialog to do nothing. You need to fix this problem manually by ensuring you scene scale is 0.01 and all your keyed scale is proportional to the scene scale change.  You can read more about this is the scene scale section of the documentation.
+You need to create the missing collection manually in the outliner, Or hit "M" and click "Create New Collection".
 
