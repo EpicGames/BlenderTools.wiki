@@ -5,7 +5,13 @@
 ### Text:
 Let's take a look at the export settings. If you look under the export settings, you'll see a series of options. All these options are operations that will get applied to your objects before they're exported to a FBX file.
 
-![1](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/export/1.png)
+![1](https://blender-tools-documentation.s3.amazonaws.com/send-to-unreal/images/export/1.png?)
+
+
+**Automatically scale bones:**
+
+This automatically scales your armature objects so they import at scale of 1
+
 
 **Export all actions:**
 
